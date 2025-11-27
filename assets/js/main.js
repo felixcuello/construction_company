@@ -288,7 +288,7 @@ document.addEventListener('DOMContentLoaded', function() {
             // Simulate form submission (replace with actual AJAX call to your backend)
             // For demo purposes, we'll just show a success message
             setTimeout(() => {
-                formMessage.textContent = 'Thank you for your message! We will get back to you soon.';
+                formMessage.textContent = '¡Gracias por su mensaje! Nos pondremos en contacto con usted pronto.';
                 formMessage.className = 'form-message success';
                 contactForm.reset();
 
@@ -310,16 +310,16 @@ document.addEventListener('DOMContentLoaded', function() {
             .then(response => response.json())
             .then(data => {
                 if (data.success) {
-                    formMessage.textContent = 'Thank you for your message! We will get back to you soon.';
+                    formMessage.textContent = '¡Gracias por su mensaje! Nos pondremos en contacto con usted pronto.';
                     formMessage.className = 'form-message success';
                     contactForm.reset();
                 } else {
-                    formMessage.textContent = 'Sorry, there was an error. Please try again.';
+                    formMessage.textContent = 'Lo sentimos, hubo un error. Por favor, inténtelo de nuevo.';
                     formMessage.className = 'form-message error';
                 }
             })
             .catch(error => {
-                formMessage.textContent = 'Sorry, there was an error. Please try again.';
+                formMessage.textContent = 'Lo sentimos, hubo un error. Por favor, inténtelo de nuevo.';
                 formMessage.className = 'form-message error';
             });
             */
@@ -337,7 +337,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const email = this.querySelector('input[type="email"]').value;
             
             // Simulate newsletter subscription
-            alert(`Thank you for subscribing with: ${email}`);
+            alert(`¡Gracias por suscribirse con: ${email}!`);
             this.reset();
 
             // Replace with actual newsletter subscription logic
@@ -494,5 +494,5 @@ document.addEventListener('DOMContentLoaded', function() {
 
     window.addEventListener('scroll', throttledScroll);
 
-    console.log('Construction Company Website Initialized Successfully!');
+    console.log('Sitio Web de Grupo Monzón Inicializado Correctamente!');
 });
