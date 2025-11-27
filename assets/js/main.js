@@ -59,6 +59,16 @@ document.addEventListener('DOMContentLoaded', function() {
             if (href.startsWith('#') && href.length > 1) {
                 e.preventDefault();
                 const targetId = href.substring(1);
+                
+                // Handle #top as special case - scroll to very top
+                if (targetId === 'top') {
+                    window.scrollTo({
+                        top: 0,
+                        behavior: 'smooth'
+                    });
+                    return;
+                }
+                
                 const targetElement = document.getElementById(targetId);
                 
                 if (targetElement) {
