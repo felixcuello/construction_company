@@ -301,24 +301,38 @@ h6 { font-size: 1rem; }
     z-index: 2;
     text-align: center;
     color: var(--white-color);
+    width: 100%;
 }
 
 .hero-text {
-    max-width: 900px;
+    width: 100%;
     margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
 }
 
 .hero-title {
-    font-size: 4rem;
-    font-weight: 700;
+    width: 100%;
+    font-size: 2rem;
+    font-weight: 400;
     line-height: 1.2;
-    margin-bottom: 40px;
+    margin-bottom: 50px;
     text-transform: uppercase;
-    letter-spacing: 3px;
+    letter-spacing: 2px;
 }
 
 .hero-title .title-line {
     display: none;
+    white-space: nowrap;
+    /* Reset properties from generic .title-line (section underlines) */
+    width: auto;
+    height: auto;
+    background: none;
+    margin: 0;
 }
 
 .hero-title .title-line.active {
@@ -338,6 +352,7 @@ h6 { font-size: 1rem; }
 }
 
 .hero-buttons {
+    width: 100%;
     display: flex;
     gap: 20px;
     justify-content: center;
@@ -1056,7 +1071,8 @@ h6 { font-size: 1rem; }
     }
     
     .hero-title {
-        font-size: 3rem;
+        font-size: 1.6rem;
+        white-space: nowrap;
     }
     
     .portfolio-grid {
@@ -1113,7 +1129,8 @@ h6 { font-size: 1rem; }
     }
     
     .hero-title {
-        font-size: 2.5rem;
+        font-size: 1.5rem;
+        white-space: normal;
     }
     
     .hero-buttons {
@@ -1153,7 +1170,9 @@ h6 { font-size: 1rem; }
     }
     
     .hero-title {
-        font-size: 2rem;
+        font-size: 1.2rem;
+        letter-spacing: 1px;
+        white-space: normal;
     }
     
     .btn {
