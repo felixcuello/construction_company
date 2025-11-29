@@ -182,7 +182,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     animateCounters();
                 }
             });
-        }, { threshold: 0.5 });
+        }, { threshold: 0.1 });
 
         observer.observe(aboutSection);
     }
@@ -494,5 +494,5 @@ document.addEventListener('DOMContentLoaded', function() {
 
     window.addEventListener('scroll', throttledScroll);
 
-    console.log('Sitio Web de Grupo Monzón Inicializado Correctamente!');
+    console.log('Sitio Web de Grupo Vértice Inicializado Correctamente!');
 });
